@@ -53,18 +53,26 @@ Nosso público inclui:
 
 
 
-Persona
-Persona: Ana, 20 anos
-•	Idade: 20 anos
-•	Ocupação: Estudante de Letras e estagiária em uma escola pública
-•	Localização: Brasília- DF
-•	Interesses: Literatura, cinema brasileiro, cultura popular, movimentos sociais, educação
-•	Comportamento digital: Usa bastante redes sociais (principalmente Twitter e TikTok), gosta de conteúdos que misturam entretenimento com reflexão e costuma assistir a filmes em plataformas gratuitas ou acessíveis.
+Persona 
+
+Brasileiro (a)
+
+Acima de 30 anos
+
+Trabalha durante o dia 
+
+Estudante ou formado 
+
+Admira muito a diversidade da cultura brasileira 
+
+Descrição - A persona gosta muito assistir filmes e séries e acompanhar novelas em seu tempo livre, além de debater com outras pessoas,sobre o que foi assistido, trocar ideias e impressões.
+
+Consumo:  A persona usará o aplicativo para encontrar conteúdo brasileiro que mostrará culturas diferentes do Brasil inteiro,  para conhecer a diversidade e até conhecer o local pessoalmente em uma futura viagem.
 
 
-🧠 O que ela busca:
-Ana Luiza quer assistir a filmes e séries nacionais que tragam representatividade, debates sociais e mostrem o Brasil real, de forma inteligente e acessível. Ela gosta de entender os contextos por trás das obras e sempre pensa: “Como eu posso usar isso na minha aula, na minha redação ou na minha vida?”
 
+🧠 O que ele(a) busca:
+Busca assistir a filmes e séries nacionais que tragam representatividade, debates sociais e mostrem o Brasil real, de forma inteligente e acessível. 
 
 
 ❤️ Como o Nacionalflix ajuda:
@@ -75,26 +83,34 @@ Ana Luiza quer assistir a filmes e séries nacionais que tragam representativida
 
 
 
-Requisitos Funcionais  
-•	Exibir recomendações de filmes e séries nacionais.
-•	Oferecer filtros de busca por tema, região, gênero e representatividade.
-•	Mostrar informações básicas sobre cada obra (título, ano, sinopse, gênero, onde assistir).
-•	Exibir sugestões relacionadas (“Se você gostou de X, veja Y”).
-•	Permitir que administradores adicionem, editem e removam conteúdos.
-•	Disponibilizar uma página “Sobre” com informações do projeto.
-•	Oferecer campo de busca por palavra-chave.
-•	Disponibilizar área de contato ou formulário de feedback.
+Requisitos Funcionais:
+
+•	Usuário realizar o cadastro no programa
+•	Usuário deve selecionar os serviços de streaming que é assinante
+•	Registrar filmes e séries assistidos
+•	Recomendações personalizadas de novos filmes e séries
+•	Usuário ser capaz de criar uma tier list 
+•	Criação de uma retrospectiva ao fim do ano contendo o que foi assistido
+•	Usuários terem a opção de compartilhar o que foi assistido, suas tier lists e retrospectivas 
+•	Usuário ser capaz de avaliar o que assistiu e ter a opção de compartilhar
 
 
-Não Funcionais
-•	O sistema deve ser responsivo (adaptável a diferentes dispositivos).
-•	O tempo de carregamento das páginas deve ser de até 3 segundos.
-•	A interface deve ser intuitiva, acessível e de fácil navegação.
-•	Utilizar tecnologias web modernas (HTML5, CSS3, JavaScript, etc.).
-•	Estar hospedado em servidor confiável.
-•	Seguir boas práticas de segurança (validação de entrada, controle de acesso).
-•	Ter conteúdo escrito em português claro e acessível.
-•	Permitir futura expansão de funcionalidades (como login ou integração com APIs).
+
+Requisitos não funcionais:
+
+•	Baixo tempo de resposta
+•	Sistema online 24/7
+•	Usabilidade
+•	Compatibilidade 
+•	Facilidade de uso e aprendizado
+•	Confiabilidade dos dados pessoais
+•	Banco de dados eficiente 
+•	Segurança de criação de usuário (padrões de criação de senha)
+•	Programa multiplataforma 
+
+
+
+
 
 
 
@@ -129,4 +145,36 @@ Diagrama de Classe
 
 Diagrama de Ishikawa
 ![Captura de tela 2025-04-01 110152](https://github.com/user-attachments/assets/e877d59e-79ba-4598-a683-fa7905d052dd)
+## # ## 
+
+
+
+
+
+Diagrama de Classe
+
+* Ana Luiza quer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Diagrama de Ishikawa
+![Captura de tela 2025-04-01 110152](https://github.com/user-attachments/assets/e877d59e-79ba-4598-a683Ela gosta de entender os contextos por trás das obras e sempre pensa: “Como eu posso usar isso na minha aula, na minha redação ou na minha vida?”
+
+-fa7905d052dd)
 ## # ## 
