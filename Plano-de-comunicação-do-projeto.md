@@ -7,9 +7,13 @@ ________________________________________________________________________________
 1. Identificação dos Stakeholders e Necessidades de Comunicação
 
 Stakeholder: Denilson e Natalia 
+
 Papel no Projeto: Desenvolvedores e gerentes do projeto
+
 Tipo de Informação: Tarefas, prazos, pendências 
+
 Frequência: Semanal
+
 Canal Preferencial: Reuniões rápidas entre a dupla / WhatsApp
 
 Stakeholder: Docente 
