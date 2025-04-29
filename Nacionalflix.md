@@ -14,15 +14,14 @@ Como estudantes atentos à cultura, à educação e à valorização do que é n
 A proposta não é apenas indicar “o que assistir”, mas também provocar reflexão sobre quem somos como povo, o que nos emociona, nos forma e nos transforma. O site convida o usuário a explorar o audiovisual nacional de forma inteligente, sensível e contextualizada, com filtros temáticos, culturais e afetivos.
 Mais do que um catálogo, somos um espaço de descoberta, aprendizado e valorização da identidade brasileira na tela.
 
-
+_________________________________________________________________________________________________________________________________________________________
 
 
 Quem somos nós?
 Somos um grupo de estudantes apaixonados por cultura, educação e, principalmente, pelas histórias que o Brasil tem a contar. Este site nasceu como um projeto acadêmico, mas vai além de um trabalho de sala de aula: é uma iniciativa que busca valorizar o audiovisual nacional e facilitar o acesso do público a filmes e séries que representam a diversidade do nosso país.
 Acreditamos no poder da arte como ferramenta de transformação, e por isso criamos este espaço com curadoria, cuidado e propósito. Cada filtro, cada recomendação, cada texto aqui tem a intenção de aproximar as pessoas do cinema brasileiro, mostrando que ele é tão plural, emocionante e necessário quanto qualquer produção internacional.
 Nosso time é formado por estudantes de Análise e Desenvolvimento de Sistemas, mas também por cidadãos curiosos, críticos e conscientes de que a cultura é uma das formas mais bonitas de entender o mundo — e o Brasil.
-
-
+_________________________________________________________________________________________________________________________________________________________
 
 
 
@@ -34,7 +33,7 @@ O site conta com filtros inteligentes que ajudam o usuário a encontrar algo par
 Seja para rir, refletir, maratonar ou se emocionar, o Nacionalflix é o seu ponto de partida para mergulhar no que o Brasil tem de melhor nas telas.
 
 
-
+_________________________________________________________________________________________________________________________________________________________
 
 
 
@@ -51,21 +50,21 @@ Nosso público inclui:
 •	E o público geral que deseja sair do óbvio e descobrir que o Brasil tem muito a oferecer no audiovisual.
 
 
-
+_________________________________________________________________________________________________________________________________________________________
 
 Persona 
 
 Brasileiro (a)
 
-Acima de 30 anos
+Todas as idades
 
-Trabalha durante o dia 
+Trabalha durante o dia/ noite 
 
 Estudante ou formado 
 
 Admira muito a diversidade da cultura brasileira 
 
-Descrição - A persona gosta muito assistir filmes e séries e acompanhar novelas em seu tempo livre, além de debater com outras pessoas,sobre o que foi assistido, trocar ideias e impressões.
+Descrição - A persona gosta muito assistir filmes e séries e acompanhar novelas em seu tempo livre, além de debater com outras pessoas, sobre o que foi assistido, trocar ideias e impressões.
 
 Consumo:  A persona usará o aplicativo para encontrar conteúdo brasileiro que mostrará culturas diferentes do Brasil inteiro,  para conhecer a diversidade e até conhecer o local pessoalmente em uma futura viagem.
 
@@ -76,12 +75,13 @@ Busca assistir a filmes e séries nacionais que tragam representatividade, debat
 
 
 ❤️ Como o Nacionalflix ajuda:
+
 •	Indica produções brasileiras de qualidade que talvez ela nunca tivesse descoberto sozinha
 •	Apresenta filtros por temas sociais, regiões e sentimentos, que combinam com o jeito de pensar dela
 •	Traz um olhar educativo e cultural, sem deixar de ser leve e acessível
 
 
-
+_________________________________________________________________________________________________________________________________________________________
 
 Requisitos Funcionais:
 
@@ -89,9 +89,6 @@ Requisitos Funcionais:
 •	Usuário deve selecionar os serviços de streaming que é assinante
 •	Registrar filmes e séries assistidos
 •	Recomendações personalizadas de novos filmes e séries
-•	Usuário ser capaz de criar uma tier list 
-•	Criação de uma retrospectiva ao fim do ano contendo o que foi assistido
-•	Usuários terem a opção de compartilhar o que foi assistido, suas tier lists e retrospectivas 
 •	Usuário ser capaz de avaliar o que assistiu e ter a opção de compartilhar
 
 
@@ -109,7 +106,7 @@ Requisitos não funcionais:
 •	Programa multiplataforma 
 
 
-
+_________________________________________________________________________________________________________________________________________________________
 
 
 
