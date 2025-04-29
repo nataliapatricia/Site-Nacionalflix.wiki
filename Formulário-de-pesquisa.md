@@ -38,3 +38,5 @@ b. Não
 
 10. O que um site de recomendações de filmes e séries nacionais precisa ter para ser realmente útil e atrativo para você?
 Resposta livre
+
+Link para participar da pesquisa: https://docs.google.com/forms/d/e/1FAIpQLScTI7dpBJwOn-MF9EiP7BpN5HiudveUBV_ORVeFO3F7y5OlUQ/viewform?usp=sharing
