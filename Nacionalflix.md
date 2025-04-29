@@ -148,7 +148,6 @@ Diagrama de Ishikawa
 
 
 
-Diagrama de Classe
 
 
 
@@ -170,11 +169,7 @@ Diagrama de Classe
 
 
 
-Diagrama de Ishikawa
-![Captura de tela 2025-04-01 110152](https://github.com/user-attachments/assets/e877d59e-79ba-4598-a683Ela gosta de entender os contextos por trás das obras e sempre pensa: “Como eu posso usar isso na minha aula, na minha redação ou na minha vida?”
 
--fa7905d052dd)
-## # ## 
 
 
 ![Cópia de Organizador Gráfico Espinha de Peixe Violeta e Verde](https://github.com/user-attachments/assets/e2191ccc-8618-482a-83aa-c8cc21ee914a)
