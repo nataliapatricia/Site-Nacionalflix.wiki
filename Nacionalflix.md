@@ -153,7 +153,7 @@ Diagrama de Ishikawa
 
 Diagrama de Classe
 
-* Ana Luiza quer
+
 
 
 
@@ -178,3 +178,9 @@ Diagrama de Ishikawa
 
 -fa7905d052dd)
 ## # ## 
+
+
+![Cópia de Organizador Gráfico Espinha de Peixe Violeta e Verde](https://github.com/user-attachments/assets/e2191ccc-8618-482a-83aa-c8cc21ee914a)
+
+
+![Colorful Creative Mind Map Graph A4 Document](https://github.com/user-attachments/assets/ed1c302e-a56a-42d0-8548-174fb59c466f)
