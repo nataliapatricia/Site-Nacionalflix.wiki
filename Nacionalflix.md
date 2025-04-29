@@ -1,6 +1,6 @@
 NACIONALFLIX
 SITE DE RECOMENDAÇÕES DE FILMES E SÉRIES NACIONAIS
-________________________________________
+_________________________________________________________________________________________________________________________________________________________
 
 
 
@@ -70,11 +70,11 @@ Consumo:  A persona usará o aplicativo para encontrar conteúdo brasileiro que 
 
 
 
-🧠 O que ele(a) busca:
+O que ele(a) busca:
 Busca assistir a filmes e séries nacionais que tragam representatividade, debates sociais e mostrem o Brasil real, de forma inteligente e acessível. 
 
 
-❤️ Como o Nacionalflix ajuda:
+Como o Nacionalflix ajuda:
 
 •	Indica produções brasileiras de qualidade que talvez ela nunca tivesse descoberto sozinha
 •	Apresenta filtros por temas sociais, regiões e sentimentos, que combinam com o jeito de pensar dela
@@ -85,9 +85,9 @@ ________________________________________________________________________________
 
 Requisitos Funcionais:
 
-•	Usuário realizar o cadastro no programa
+•	Usuário realizar o cadastro no site
 •	Usuário deve selecionar os serviços de streaming que é assinante
-•	Registrar filmes e séries assistidos
+•	Marcar filmes e séries assistidos
 •	Recomendações personalizadas de novos filmes e séries
 •	Usuário ser capaz de avaliar o que assistiu e ter a opção de compartilhar
 
