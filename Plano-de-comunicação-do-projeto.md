@@ -6,27 +6,23 @@ Responsáveis: Denilson e Natalia
 _________________________________________________________________________________________________________________________________________________________
 1. Identificação dos Stakeholders e Necessidades de Comunicação
 
-Stakeholder: Denilson e Natalia 
+Stakeholder: Denilson e Natalia |
+Papel no Projeto: Desenvolvedores e gerentes do projeto |
+Tipo de Informação: Tarefas, prazos, pendências |
+Frequência: Semanal |
+Canal Preferencial: Reuniões rápidas entre a dupla / WhatsApp |
 
-Papel no Projeto: Desenvolvedores e gerentes do projeto
+Stakeholder: Docente |
+Papel no Projeto: Avaliador e orientador acadêmico |
+Tipo de Informação: Progresso geral, entregas |
+Frequência: Semanal e por entrega |
+Canal Preferencial: Espaço aluno / Durante a aula |
 
-Tipo de Informação: Tarefas, prazos, pendências 
-
-Frequência: Semanal
-
-Canal Preferencial: Reuniões rápidas entre a dupla / WhatsApp
-
-Stakeholder: Docente 
-Papel no Projeto: Avaliador e orientador acadêmico
-Tipo de Informação: Progresso geral, entregas
-Frequência: Semanal e por entrega
-Canal Preferencial: Espaço aluno / Durante a aula
-
-Stakeholder: Usuários Teste
-Papel no Projeto: Fornecedores de feedback
-Tipo de Informação: Opiniões sobre o protótipo
-Frequência: Por entrega
-Canal Preferencial: Google Forms / WhatsApp
+Stakeholder: Usuários Teste |
+Papel no Projeto: Fornecedores de feedback |
+Tipo de Informação: Opiniões sobre o protótipo |
+Frequência: Por entrega |
+Canal Preferencial: Google Forms / WhatsApp |
 _______________________________________________________________________________________________________________________________________________________
 2. Canais de Comunicação
 
