@@ -140,11 +140,10 @@ Diagrama de Classe
 
 
 
-Diagrama de Ishikawa
-![Captura de tela 2025-04-01 110152](https://github.com/user-attachments/assets/e877d59e-79ba-4598-a683-fa7905d052dd)
-## # ## 
 
 
+
+![Organizador Gráfico Espinha de Peixe Violeta e Verde](https://github.com/user-attachments/assets/ce986d6d-023c-438a-8911-09a8a92712a7)
 
 
 
