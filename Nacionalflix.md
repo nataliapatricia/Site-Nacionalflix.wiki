@@ -115,9 +115,7 @@ ________________________________________________________________________________
 
 Diagrama de Classe
 
-
-
-
+![Captura de tela 2025-04-29 190449](https://github.com/user-attachments/assets/4e02887b-2ce1-48d5-befd-a81e4d8a9abf)
 
 
 
