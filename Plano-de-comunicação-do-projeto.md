@@ -10,75 +10,75 @@ Stakeholder: Denilson e Natalia |
 Papel no Projeto: Desenvolvedores e gerentes do projeto |
 Tipo de Informação: Tarefas, prazos, pendências |
 Frequência: Semanal |
-Canal Preferencial: Reuniões rápidas entre a dupla / WhatsApp |
+Canal Preferencial: Reuniões rápidas entre a dupla / WhatsApp 
 
 Stakeholder: Docente |
 Papel no Projeto: Avaliador e orientador acadêmico |
 Tipo de Informação: Progresso geral, entregas |
 Frequência: Semanal e por entrega |
-Canal Preferencial: Espaço aluno / Durante a aula |
+Canal Preferencial: Espaço aluno / Durante a aula 
 
 Stakeholder: Usuários Teste |
 Papel no Projeto: Fornecedores de feedback |
 Tipo de Informação: Opiniões sobre o protótipo |
 Frequência: Por entrega |
-Canal Preferencial: Google Forms / WhatsApp |
+Canal Preferencial: Google Forms / WhatsApp  
 _______________________________________________________________________________________________________________________________________________________
 2. Canais de Comunicação
 
-Canal:WhatsApp
-Propósito: Comunicação rápida
-Participantes: Dupla + usuários teste
-Frequência: Contínua
-Tipo de Informação: Dúvidas, lembretes
-Responsável: Ambos
+Canal:WhatsApp |
+Propósito: Comunicação rápida |
+Participantes: Dupla + usuários teste |
+Frequência: Contínua |
+Tipo de Informação: Dúvidas, lembretes |
+Responsável: Ambos 
 
-Canal: Google Drive
-Propósito: Armazenar documentos e protótipos
-Participantes: Dupla
-Frequência: Contínua
-Tipo de Informação: Arquivos, versões do projeto
-Responsável: Ambos
+Canal: Google Drive |
+Propósito: Armazenar documentos e protótipos |
+Participantes: Dupla |
+Frequência: Contínua |
+Tipo de Informação: Arquivos, versões do projeto |
+Responsável: Ambos 
 
-Canal: E-mail
-Propósito: Comunicação com o docente
-Participantes: Dupla + Docente
-Frequência: Por entrega / dúvidas
-Tipo de Informação: Entregas, perguntas
-Responsável: Denilson ou Natalia
+Canal: E-mail |
+Propósito: Comunicação com o docente |
+Participantes: Dupla + Docente |
+Frequência: Por entrega / dúvidas |
+Tipo de Informação: Entregas, perguntas |
+Responsável: Denilson ou Natalia 
 
-Canal: Google Forms
-Propósito: Coletar feedback de usuários
-Participantes: Usuários teste
-Frequência: Por sprint
-Tipo de Informação: Avaliação de funcionalidades
-Responsável: Denilson ou Natalia
+Canal: Google Forms |
+Propósito: Coletar feedback de usuários |
+Participantes: Usuários teste |
+Frequência: Por sprint |
+Tipo de Informação: Avaliação de funcionalidades |
+Responsável: Denilson ou Natalia 
 _________________________________________________________________________________________________________________________________________________________
 3. Mensagens Chave
 
-Mensagem: Atualização do Progresso 
-Responsável: Denilson e Natalia
-Destinatário: Docente
-Canal: Espaço aluno / Aula
-Frequência: Semanal ou por entrega
+Mensagem: Atualização do Progresso |
+Responsável: Denilson e Natalia |
+Destinatário: Docente |
+Canal: Espaço aluno / Aula |
+Frequência: Semanal ou por entrega 
 
-Mensagem: Ajustes ou mudanças
-Responsável: Denilson e Natalia
-Destinatário: Entre a dupla
-Canal: WhatsApp / Aula
-Frequência: Imediato
+Mensagem: Ajustes ou mudanças |
+Responsável: Denilson e Natalia |
+Destinatário: Entre a dupla |
+Canal: WhatsApp / Aula |
+Frequência: Imediato 
 
-Mensagem: Feedback de testes
-Responsável: Denilson ou Natalia
-Destinatário: Equipe
-Canal: Google Forms
-Frequência: Por entrega
+Mensagem: Feedback de testes |
+Responsável: Denilson ou Natalia |
+Destinatário: Equipe |
+Canal: Google Forms |
+Frequência: Por entrega 
 
-Mensagem: Agendamento de entrega
-Responsável: Denilson e Natalia
-Destinatário: Docente
-Canal: Espaço aluno / Aula
-Frequência: Conforme necessário
+Mensagem: Agendamento de entrega |
+Responsável: Denilson e Natalia |
+Destinatário: Docente |
+Canal: Espaço aluno / Aula |
+Frequência: Conforme necessário 
 _________________________________________________________________________________________________________________________________________________________
 4. Regras e Protocolos de Comunicação
 
