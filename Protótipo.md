@@ -1,3 +1,5 @@
+Link para o protótipo funcional: https://www.figma.com/proto/hAvhdcSJfWv5PwGSodN59y/Prot%C3%B3tipo-de-tela?node-id=606-9&p=f&t=bALueCIfQ51E24sJ-1&scaling=min-zoom&content-scaling=fixed&page-id=1669%3A162202&starting-point-node-id=606%3A9
+
 Tela Cadastro
 ![Captura de tela 2025-06-10 092342](https://github.com/user-attachments/assets/a383013c-e75e-43e8-9687-d05669a56269)
 Tela Login
@@ -15,4 +17,5 @@ Sinopse
 Fotos
 ![Captura de tela 2025-06-10 202407](https://github.com/user-attachments/assets/b2b587ae-6929-4b16-95ba-873f893281ba)
 Trailer
-![Captura de tela 2025-06-10 202423](https://github.com/user-attachments/assets/31408440-e8b1-4b1c-b980-f1134a6f6bc7)
+![Captura de tela 2025-06-10 202601](https://github.com/user-attachments/assets/5b45fe96-e6f9-45d1-9b77-6e460971a7a6)
+
