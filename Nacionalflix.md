@@ -173,3 +173,5 @@ Diagrama de Classe
 
 
 ![Colorful Creative Mind Map Graph A4 Document](https://github.com/user-attachments/assets/ed1c302e-a56a-42d0-8548-174fb59c466f)
+
+![Captura de tela 2025-06-10 101414](https://github.com/user-attachments/assets/9d4b819f-6fec-4997-b9b3-1cb3168a3a1c)
