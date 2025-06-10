@@ -12,3 +12,7 @@ Realizar Comentários
 ![Captura de tela 2025-06-10 092722](https://github.com/user-attachments/assets/bacfc239-447e-4329-bcef-08a172113e92)
 Sinopse
 ![Captura de tela 2025-06-10 092855](https://github.com/user-attachments/assets/afacd349-b96c-4fa8-ac4d-02d668389564)
+Fotos
+![Captura de tela 2025-06-10 202407](https://github.com/user-attachments/assets/b2b587ae-6929-4b16-95ba-873f893281ba)
+Trailer
+![Captura de tela 2025-06-10 202423](https://github.com/user-attachments/assets/31408440-e8b1-4b1c-b980-f1134a6f6bc7)
