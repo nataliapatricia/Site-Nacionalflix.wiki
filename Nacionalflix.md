@@ -3,7 +3,7 @@ SITE DE RECOMENDAÇÕES DE FILMES E SÉRIES NACIONAIS
 _________________________________________________________________________________________________________________________________________________________
 
 Contextualização  
-O audiovisual brasileiro é rico, diverso e potente mas, muitas vezes, invisibilizado frente às grandes produções estrangeiras. Mesmo com talentos reconhecidos internacionalmente, muitos filmes e séries nacionais ainda são pouco divulgados e consumidos dentro do nosso próprio país. Como estudantes atentos à cultura, à educação e à valorização do que é nosso, criamos este site com o objetivo de aproximar o público do cinema e das séries brasileiras, promovendo o acesso a conteúdos que representam diferentes regiões, realidades, vozes e estéticas do Brasil. A proposta não é apenas indicar “o que assistir”, mas também provocar reflexão sobre quem somos como povo, o que nos emociona, nos forma e nos transforma. O site convida o usuário a explorar o audiovisual nacional de forma inteligente, sensível e contextualizada, com filtros temáticos, culturais e afetivos. Mais do que um catálogo, somos um espaço de descoberta, aprendizado e valorização da identidade brasileira na tela.
+Nosso site está sendo criado para recomendar filmes e séries brasileiras que muitas vezes ficam de fora das grandes plataformas. Acreditamos no valor do audiovisual nacional e queremos ajudar as pessoas a conhecerem produções de diferentes regiões e realidades do Brasil. A ideia não é só dizer o que assistir, mas também mostrar o que o nosso cinema tem a dizer sobre quem somos e mostrar conteúdo brasileiro de qualidade, de forma prática e organizada.
 _________________________________________________________________________________________________________________________________________________________
 
 O que é o Nacionalflix?  
@@ -12,8 +12,8 @@ ________________________________________________________________________________
 
 Público-alvo  
 O Nacionalflix é voltado para pessoas interessadas em consumir, conhecer e valorizar o audiovisual brasileiro, especialmente aquelas que buscam mais do que puro entretenimento: querem conteúdo com identidade, cultura, reflexão e representatividade.  
-Nosso público inclui:
 
+Nosso público inclui:
 • Estudantes que buscam obras nacionais como apoio para redações, debates e projetos escolares;  
 • Professores e educadores, que podem usar o site como ferramenta pedagógica;  
 • Pessoas curiosas, que querem explorar o Brasil pelas telas, suas regiões, sotaques, costumes, conflitos e histórias;  
@@ -23,7 +23,7 @@ Nosso público inclui:
 _________________________________________________________________________________________________________________________________________________________
 
 Persona  
-Brasileiro (a)  
+Brasileiro(a)  
 Todas as idades  
 Estudante ou formado  
 Admira muito a diversidade da cultura brasileira  
