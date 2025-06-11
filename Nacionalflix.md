@@ -13,7 +13,7 @@ ________________________________________________________________________________
 Público-alvo  
 O Nacionalflix é voltado para pessoas interessadas em consumir, conhecer e valorizar o audiovisual brasileiro, especialmente aquelas que buscam mais do que puro entretenimento: querem conteúdo com identidade, cultura, reflexão e representatividade.  
 
-Nosso público inclui:
+Nosso público inclui:  
 • Estudantes que buscam obras nacionais como apoio para redações, debates e projetos escolares;  
 • Professores e educadores, que podem usar o site como ferramenta pedagógica;  
 • Pessoas curiosas, que querem explorar o Brasil pelas telas, suas regiões, sotaques, costumes, conflitos e histórias;  
