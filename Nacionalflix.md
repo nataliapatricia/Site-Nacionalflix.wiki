@@ -10,7 +10,7 @@ O que é o Nacionalflix?
 O Nacionalflix é a nossa plataforma de recomendações de filmes e séries 100% brasileiras. O site nasceu com a proposta de valorizar o audiovisual nacional e ajudar o público a descobrir obras incríveis que muitas vezes passam despercebidas. Aqui, o objetivo é mostrar que o Brasil também tem produções de qualidade, com histórias fortes, cultura viva e identidade própria. O nome "Nacionalflix" é uma brincadeira com o universo do streaming, mas com o foco totalmente voltado ao que é nosso. Seja para rir, refletir, maratonar ou se emocionar, o Nacionalflix é o seu ponto de partida para mergulhar no que o Brasil tem de melhor nas telas.
 _________________________________________________________________________________________________________________________________________________________
 
-Público-alvo
+Público-alvo  
 O Nacionalflix é voltado para pessoas interessadas em consumir, conhecer e valorizar o audiovisual brasileiro, especialmente aquelas que buscam mais do que puro entretenimento: querem conteúdo com identidade, cultura, reflexão e representatividade.  
 Nosso público inclui:
 
