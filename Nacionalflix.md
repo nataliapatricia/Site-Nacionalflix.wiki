@@ -40,7 +40,7 @@ Como o Nacionalflix ajuda:
 _________________________________________________________________________________________________________________________________________________________
 
 Requisitos Funcionais:  
-RD01 - Usuário realizar o cadastro no site;  
+RF01 - Usuário realizar o cadastro no site;  
 RF02 - Buscar títulos no site;  
 RF03 - O site deve informar plataformas de streaming que o título selecionado está disponivel para ser assistido, além de imagens do filme e trailer;  
 RF04 - O usuário deve ser capaz de selecionar as plataformas de streaming que ele é assinante para mostrar títulos compatíveis;  
