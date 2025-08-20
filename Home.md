@@ -41,10 +41,10 @@ ________________________________________________________________________________
 
 Histórias de usuário:
 
-Como um amante de cinema, quero receber recomendações personalizadas de filmes e séries, para que eu possa descobrir novos conteúdos alinhados com meus interesses.
-Como um usuário frequente, quero que a plataforma acompanhe meu histórico de visualizações e avaliações, para refinar continuamente as recomendações que recebo.
-Como um usuário curioso, quero ler sinopses e críticas de filmes e séries recomendados, para ajudar na minha decisão de assistir ou não.
-Como um usuário social, quero compartilhar minhas recomendações com amigos ou em redes sociais, para discutir e promover filmes e séries que eu goste.
+* Como um amante de cinema, quero receber recomendações personalizadas de filmes e séries, para que eu possa descobrir novos conteúdos alinhados com meus interesses.  
+* Como um usuário frequente, quero que a plataforma acompanhe meu histórico de visualizações e avaliações, para refinar continuamente as recomendações que recebo.  
+* Como um usuário curioso, quero ler sinopses e críticas de filmes e séries recomendados, para ajudar na minha decisão de assistir ou não.  
+* Como um usuário social, quero compartilhar minhas recomendações com amigos ou em redes sociais, para discutir e promover filmes e séries que eu goste.  
 
 _________________________________________________________________________________________________________________________________________________________
 
